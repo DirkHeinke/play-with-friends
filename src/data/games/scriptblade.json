@@ -1,0 +1,18 @@
+{
+  "slug": "scriptblade",
+  "title": "ScriptBlade",
+  "description": "A free word battle game in your browser. On your turn, type a word that contains the given letters to attack another player, and longer, rarer words hit harder. Create a room, share the invite link, and fill empty seats with bots.",
+  "url": "https://scriptblade.com/",
+  "players": {
+    "min": 1,
+    "max": 10,
+    "softLimit": false
+  },
+  "price": 0,
+  "duration": ["short", "medium"],
+  "platforms": ["web"],
+  "multiplayerType": ["remote"],
+  "tags": [],
+  "controls": [],
+  "image": "images/scriptblade.webp"
+}
